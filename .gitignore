@@ -1,0 +1,21 @@
+# Raw and intermediate genomic datasets (~4.8 GB local files)
+/data/
+*.tar.gz
+*.vcf.gz
+*.tsv.gz
+
+# Node / Vite
+node_modules/
+app/dist/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+.env
+.env.*
